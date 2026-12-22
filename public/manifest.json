@@ -1,0 +1,19 @@
+{
+  "name": "Snap Gallery",
+  "short_name": "Snap Gallery",
+  "description": "Local-first photo gallery with Liquid Glass controls, spring animations, pinch-to-zoom grid, and customizable motion settings.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f4fb",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

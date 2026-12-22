@@ -1,11 +1,32 @@
-<div align="center">
+# Snap Gallery
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Local-first photo gallery web application built with React, Vite, Tailwind CSS, and Motion.
 
-  <h1>Built with AI Studio</h2>
+## Run Locally
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Build for Production
 
-</div>
+```bash
+npm run build
+```
+
+The production build outputs to `dist/` with relative asset paths (`base: './'`), so it works cleanly on:
+
+- **GitHub Pages** (upload `dist/` or deploy with GitHub Actions)
+- **APK Builders** (WebIntoApp, Website2APK, PWABuilder, Cordova, Capacitor)
+- **Any static host** (Vercel, Netlify, Cloudflare Pages)
+
+## Build an Android APK with Capacitor
+
+```bash
+npm install @capacitor/core @capacitor/cli @capacitor/android
+npx cap add android
+npm run build
+npx cap copy android
+npx cap open android
+```

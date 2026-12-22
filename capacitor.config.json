@@ -1,0 +1,9 @@
+{
+  "appId": "com.snapgallery.app",
+  "appName": "Snap Gallery",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
