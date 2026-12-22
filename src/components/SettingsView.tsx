@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, RotateCcw, Sun, Trash2 } from 'lucide-react';
+import { Download, Moon, RotateCcw, Sun, Trash2 } from 'lucide-react';
 import { useSettings } from '../context/SettingsContext';
 import { LiquidGlassButton } from './LiquidGlass';
 
@@ -328,6 +328,39 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <RotateCcw className="h-3.5 w-3.5" />
             <span>Restore Default Library</span>
           </LiquidGlassButton>
+        </div>
+      </section>
+
+      {/* Export / Download ZIPs */}
+      <section className="space-y-4">
+        <div className="border-b border-slate-900/[0.08] pb-3 dark:border-white/[0.1]">
+          <h2 className="text-base font-semibold text-[var(--text-primary)]">
+            Download ZIP
+          </h2>
+        </div>
+
+        <p className="text-xs leading-relaxed text-[var(--text-secondary)]">
+          Download the ready-to-use static build for APK builders or the full fixed source code for GitHub and Capacitor.
+        </p>
+
+        <div className="flex flex-wrap items-center gap-3 pt-1">
+          <a
+            href="./downloads/snap-gallery-apk-ready.zip"
+            download="snap-gallery-apk-ready.zip"
+            className="inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-full border border-white/25 bg-violet-600/92 px-4 py-2 text-xs font-medium text-white shadow-[0_8px_24px_rgba(124,58,237,0.28)] backdrop-blur-md transition-colors hover:bg-violet-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>Download APK-Ready ZIP</span>
+          </a>
+
+          <a
+            href="./downloads/snap-gallery-github-source.zip"
+            download="snap-gallery-github-source.zip"
+            className="liquid-glass-surface inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-full px-4 py-2 text-xs font-medium text-[var(--text-primary)] transition-colors hover:border-slate-900/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500 dark:hover:border-white/25"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>Download GitHub Source ZIP</span>
+          </a>
         </div>
       </section>
     </div>
